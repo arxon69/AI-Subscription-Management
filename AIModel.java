@@ -17,6 +17,8 @@
         this.parameterCount = parameterCount;
         this.contextWindow  = contextWindow;
     }
+
+    
 //getter method
     public String getModelName(){ 
         return modelName; 
@@ -25,6 +27,8 @@
          return price;
          }
     public int getParameterCount(){ 
+
+
         return parameterCount;
      }
     public int getContextWindow(){
